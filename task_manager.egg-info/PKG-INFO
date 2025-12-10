@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: task-manager
+Version: 0.1.0
+Summary: Terminal Task Manager (OOP) with search, sorting, timestamps and JSON persistence
+Author: You
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
